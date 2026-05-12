@@ -1,0 +1,27 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+
+# Dataset & Processing
+pillow>=10.0.0
+scikit-image>=0.20.0
+
+# Visualization & Monitoring
+matplotlib>=3.7.0
+tqdm>=4.65.0
+tensorboard>=2.13.0
+
+# Utilities
+click>=8.1.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Optional: Interactive UI
+gradio>=3.40.0
+
+# Development
+black>=23.0.0
+pylint>=2.17.0
+mypy>=1.0.0
+pytest>=7.4.0
